@@ -463,6 +463,8 @@ arc4random(void)
 }
 #endif
 
+// glibc compiler now includes arc4random_buf
+#if 0
 ARC4RANDOM_EXPORT void
 arc4random_buf(void *buf_, size_t n)
 {
@@ -476,6 +478,7 @@ arc4random_buf(void *buf_, size_t n)
 	}
 	ARC4_UNLOCK_();
 }
+#endif
 
 #ifndef ARC4RANDOM_NOUNIFORM
 /*
